@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://queyyz.github.io/resume/"><img src="./assets/shrine-banner.svg" width="100%" alt="Yo, I'm Tanapol" /></a>
+<a href="https://queyyz.github.io/resume/"><img src="./assets/shrine-banner-red.svg" width="100%" alt="Yo, I'm Tanapol" /></a>
 
 <img src="./assets/motto-red.svg" width="80%" alt="「世界がないなら、創ればいい。」 If the world doesn't exist, I'll just create it." />
 
@@ -39,11 +39,11 @@ so I can understand both how a system works and why people need it.
 
 ## <img src="./assets/h-skills-red.svg" width="100%" alt="Skill Tree" />
 
-<img src="./assets/skill-tree-3.svg" width="100%" alt="Skill tree. Main path: Game Development, Story-Driven Games, XR and Virtual Reality, Gameplay Programming, Level Design. Side paths: Web Development, Mobile Apps, UI/UX Design. Support skills: Business Analysis, Software Testing, Cybersecurity." />
+<img src="./assets/skill-tree-red.svg" width="100%" alt="Skill tree. Main path: Game Development, Story-Driven Games, XR and Virtual Reality, Gameplay Programming, Level Design. Side paths: Web Development, Mobile Apps, UI/UX Design. Support skills: Business Analysis, Software Testing, Cybersecurity." />
 
 ## <img src="./assets/h-gear-red.svg" width="100%" alt="Inventory" />
 
-<img src="./assets/inventory-2.svg" width="100%" alt="Inventory. Engines and Code: Unity, Godot, Unreal, C#. XR: XR Toolkit, OpenXR, Meta Quest. Art and Audio: Photoshop, Aseprite, Blender, Maya, Substance, GIMP, FMOD, Audacity. Story Game Kit, learning next: Ren'Py, Ink, Yarn Spinner, Live2D, Spine, Clip Studio. Workshop: Git, GitHub, Unity VCS, VS Code, Figma. AI Companions: Claude, Codex." />
+<img src="./assets/inventory-red.svg" width="100%" alt="Inventory. Engines and Code: Unity, Godot, Unreal, C#. XR: XR Toolkit, OpenXR, Meta Quest. Art and Audio: Photoshop, Aseprite, Blender, Maya, Substance, GIMP, FMOD, Audacity. Story Game Kit, learning next: Ren'Py, Ink, Yarn Spinner, Live2D, Spine, Clip Studio. Workshop: Git, GitHub, Unity VCS, VS Code, Figma. AI Companions: Claude, Codex." />
 
 <sub>The Story Game Kit holds the tools I am learning next.</sub>
 
@@ -204,6 +204,6 @@ fixes, error handling, dependency updates, and automated API tests.
 
 <div align="center">
 
-<img src="./assets/shrine-footer-2.svg" width="100%" alt="「次に創る世界で、また会おう。」 See you in the next world I create." />
+<img src="./assets/shrine-footer-red.svg" width="100%" alt="「次に創る世界で、また会おう。」 See you in the next world I create." />
 
 </div>
