@@ -196,6 +196,7 @@ fixes, error handling, dependency updates, and automated API tests.
 <a href="https://www.linkedin.com/in/tanapol-treerattananupap-5a3042455/"><img src="./assets/site-btn-linkedin.svg" height="46" alt="LinkedIn: Tanapol Treerattananupap" /></a>
 <a href="mailto:melovekamisatoayaka@gmail.com"><img src="./assets/site-btn-email.svg" height="46" alt="Email: melovekamisatoayaka@gmail.com" /></a>
 <a href="https://github.com/queyyz"><img src="./assets/site-btn-github.svg" height="46" alt="GitHub: queyyz" /></a>
+<picture><img src="./assets/site-btn-discord.svg" height="46" alt="Discord: que.y" /></picture>
 
 ---
 
