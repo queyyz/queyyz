@@ -69,9 +69,9 @@ so I can understand both how a system works and why people need it.
 ## <img src="./assets/site-h-quests.svg" width="100%" alt="Quest Log" />
 
 <p align="center">
-<a href="https://github.com/queyyz/VirtualRealityFireSafetyTrainingSystem"><img align="top" src="./assets/site-quest-vr-fire-safety.svg" width="50%" alt="VR Fire Safety: open the project" /></a><a href="https://github.com/queyyz/FlameMatch"><img align="top" src="./assets/site-quest-flamematch.svg" width="50%" alt="FlameMatch: open the project" /></a><br />
-<a href="https://github.com/queyyz/FireSOSS"><img align="top" src="./assets/site-quest-firesoss.svg" width="18%" alt="FireSOSS: open the project" /></a><a href="https://queyyz.github.io/resume/"><img align="top" src="./assets/site-quest-fox.svg" width="64%" alt="A white nine-tailed fox with gold markings under a blood moon" /></a><a href="https://github.com/queyyz/AI_YOLO"><img align="top" src="./assets/site-quest-ai-yolo.svg" width="18%" alt="AI_YOLO: open the project" /></a><br />
-<a href="https://github.com/queyyz/Agent_Wallboard_Team"><img align="top" src="./assets/site-quest-agent-wallboard.svg" width="50%" alt="Agent Wallboard: open the project" /></a><a href="https://github.com/queyyz?tab=repositories"><img align="top" src="./assets/site-quest-next.svg" width="50%" alt="Next Quest: see all repositories" /></a>
+<a href="https://github.com/queyyz/VirtualRealityFireSafetyTrainingSystem"><img align="top" src="./assets/site-quest-vr-fire-safety-2.svg" width="50%" alt="VR Fire Safety: open the project" /></a><a href="https://github.com/queyyz/FlameMatch"><img align="top" src="./assets/site-quest-flamematch-2.svg" width="50%" alt="FlameMatch: open the project" /></a><br />
+<a href="https://github.com/queyyz/FireSOSS"><img align="top" src="./assets/site-quest-firesoss-2.svg" width="18%" alt="FireSOSS: open the project" /></a><a href="https://queyyz.github.io/resume/"><img align="top" src="./assets/site-quest-fox-2.svg" width="64%" alt="A white nine-tailed fox with gold markings under a blood moon" /></a><a href="https://github.com/queyyz/AI_YOLO"><img align="top" src="./assets/site-quest-ai-yolo-2.svg" width="18%" alt="AI_YOLO: open the project" /></a><br />
+<a href="https://github.com/queyyz/Agent_Wallboard_Team"><img align="top" src="./assets/site-quest-agent-wallboard-2.svg" width="100%" alt="Agent Wallboard: open the project" /></a>
 </p>
 
 <sub>Click a blue flame to open that project, or read the details below.</sub>
@@ -170,8 +170,6 @@ fixes, error handling, dependency updates, and automated API tests.
 <a href="https://github.com/queyyz/Agent_Wallboard_Team"><img src="./assets/site-btn-repo.svg" height="46" alt="View Repository" /></a>
 
 </details>
-
-<picture><img align="absmiddle" src="./assets/icon-seal.svg" width="24" alt="" /></picture>&nbsp;**Next Quest:** *Loading...* New projects are on the way.
 
 ## <img src="./assets/site-h-medals.svg" width="100%" alt="Achievements Unlocked" />
 
