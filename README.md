@@ -38,7 +38,7 @@ so I can understand both how a system works and why people need it.
 
 ## <img src="./assets/site-h-skills.svg" width="100%" alt="Skill Tree" />
 
-<img src="./assets/site-skills.svg" width="100%" alt="Skill tree. Main path: Game Development, Story-Driven Games, XR and Virtual Reality, Gameplay Programming, Level Design. Side paths: Web Development, Mobile Apps, UI/UX Design. Support skills: Business Analysis, Software Testing, Cybersecurity." />
+<img src="./assets/site-skills-2.svg" width="100%" alt="Skill tree. Main path: Game Development, Story-Driven Games, XR and Virtual Reality, Gameplay Programming, Level Design. Side paths: Web Development, Mobile Apps, UI/UX Design. Support skills: Business Analysis, Software Testing, Cybersecurity." />
 
 ## <img src="./assets/site-h-gear.svg" width="100%" alt="Inventory" />
 
