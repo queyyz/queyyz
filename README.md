@@ -42,7 +42,7 @@ so I can understand both how a system works and why people need it.
 
 ## <img src="./assets/site-h-gear.svg" width="100%" alt="Inventory" />
 
-<img src="./assets/site-inventory-4.svg" width="100%" alt="Inventory. Engines and Code: Unity, Godot, Unreal, C#. XR: XR Toolkit, OpenXR, Meta Quest. Art and Audio: Photoshop, Blender, FMOD, Audacity. Story Game Kit: Ren'Py, Ink, Yarn Spinner, Live2D, Spine, Clip Studio. Workshop: Git, GitHub, Unity VCS, VS Code, Figma. AI Companions: Claude, Codex." />
+<img src="./assets/site-inventory-5.svg" width="100%" alt="Inventory. Engines and Code: Unity, Godot, Unreal, C#. XR: XR Toolkit, OpenXR, Meta Quest. Art and Audio: Photoshop, Blender, FMOD, Audacity. Story Game Kit: Ren'Py, Yarn Spinner, Live2D, Spine, Clip Studio. Workshop: Git, GitHub, Unity VCS, VS Code, Figma. AI Companions: Claude, Codex." />
 
 <sub>The Story Game Kit holds the tools I am learning next.</sub>
 
@@ -53,7 +53,7 @@ so I can understand both how a system works and why people need it.
 |---|---|
 | <picture><img align="absmiddle" src="./assets/icon-katana.svg" width="24" alt="" /></picture>&nbsp;**Game & XR** | <img src="https://skillicons.dev/icons?i=unity,unreal,godot,cs" height="40" /><br>![XR Interaction Toolkit](https://img.shields.io/badge/XR_Interaction_Toolkit-5C0A14?style=flat-square&logo=unity&logoColor=FF6A55) ![OpenXR](https://img.shields.io/badge/OpenXR-7A0E1A?style=flat-square) ![Meta Quest](https://img.shields.io/badge/Meta_Quest-470811?style=flat-square&logo=meta&logoColor=FF6A55) |
 | <picture><img align="absmiddle" src="./assets/icon-fan.svg" width="24" alt="" /></picture>&nbsp;**Art & Audio** | <img src="https://skillicons.dev/icons?i=blender,ps" height="40" /><br>![FMOD](https://img.shields.io/badge/FMOD-7A0E1A?style=flat-square&logo=fmod&logoColor=FF6A55) ![Audacity](https://img.shields.io/badge/Audacity-470811?style=flat-square&logo=audacity&logoColor=FF6A55) |
-| <picture><img align="absmiddle" src="./assets/icon-scroll.svg" width="24" alt="" /></picture>&nbsp;**Story Games**<br><sub>Learning next</sub> | ![Ren'Py](https://img.shields.io/badge/Ren'Py-5C0A14?style=flat-square&logo=renpy&logoColor=FF6A55) ![Ink](https://img.shields.io/badge/Ink-7A0E1A?style=flat-square) ![Yarn Spinner](https://img.shields.io/badge/Yarn_Spinner-470811?style=flat-square) ![Live2D](https://img.shields.io/badge/Live2D-5C0A14?style=flat-square) ![Spine](https://img.shields.io/badge/Spine-7A0E1A?style=flat-square&logo=spine&logoColor=FF6A55) ![Clip Studio Paint](https://img.shields.io/badge/Clip_Studio_Paint-470811?style=flat-square) |
+| <picture><img align="absmiddle" src="./assets/icon-scroll.svg" width="24" alt="" /></picture>&nbsp;**Story Games**<br><sub>Learning next</sub> | ![Ren'Py](https://img.shields.io/badge/Ren'Py-5C0A14?style=flat-square&logo=renpy&logoColor=FF6A55) ![Yarn Spinner](https://img.shields.io/badge/Yarn_Spinner-470811?style=flat-square) ![Live2D](https://img.shields.io/badge/Live2D-5C0A14?style=flat-square) ![Spine](https://img.shields.io/badge/Spine-7A0E1A?style=flat-square&logo=spine&logoColor=FF6A55) ![Clip Studio Paint](https://img.shields.io/badge/Clip_Studio_Paint-470811?style=flat-square) |
 | <picture><img align="absmiddle" src="./assets/icon-gourd.svg" width="24" alt="" /></picture>&nbsp;**Languages** | <img src="https://skillicons.dev/icons?i=cs,js,ts,py,c,dart,kotlin,html,css" height="40" /> |
 | <picture><img align="absmiddle" src="./assets/icon-temari.svg" width="24" alt="" /></picture>&nbsp;**Web** | <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express" height="40" /> |
 | <picture><img align="absmiddle" src="./assets/icon-lantern.svg" width="24" alt="" /></picture>&nbsp;**Mobile** | <img src="https://skillicons.dev/icons?i=flutter,androidstudio" height="40" /><br>![Android](https://img.shields.io/badge/Android-5C0A14?style=flat-square&logo=android&logoColor=FF6A55) |
@@ -180,15 +180,6 @@ fixes, error handling, dependency updates, and automated API tests.
 | <picture><img align="absmiddle" src="./assets/icon-mirror.svg" width="24" alt="Unlocked" /></picture> | **[Trained an Object Detector](https://github.com/queyyz/AI_YOLO)** | YOLO model that recognises 3 drinks | 2026 |
 | <picture><img align="absmiddle" src="./assets/icon-medal.svg" width="24" alt="Unlocked" /></picture> | **IC3 Digital Literacy Certification** | Global Standard 6 — Level 1 | Jan 23, 2026 |
 | <picture><img align="absmiddle" src="./assets/icon-omamori.svg" width="24" alt="Unlocked" /></picture> | **Fortinet NSE 2** | Network Security Expert Level 2 | Aug 14, 2026 |
-| <picture><img align="absmiddle" src="./assets/icon-seal.svg" width="24" alt="Locked" /></picture> | **Release My First Story Adventure Game** | A short game with choices and more than one ending | Up next |
-| <picture><img align="absmiddle" src="./assets/icon-seal.svg" width="24" alt="Locked" /></picture> | [Global Game Jam 2027](https://globalgamejam.org/) | Make a new game from scratch at a game jam | Jan 25–31, 2027 |
-| <picture><img align="absmiddle" src="./assets/icon-seal.svg" width="24" alt="Locked" /></picture> | [Your First Yarn Spinner Game](https://docs.yarnspinner.dev/yarn-spinner-for-unity/example-project-1) | Yarn Spinner tutorial for Unity | Up next |
-| <picture><img align="absmiddle" src="./assets/icon-seal.svg" width="24" alt="Locked" /></picture> | [2D Adventure Game](https://learn.unity.com/course/2d-beginner-adventure-game) | Unity Learn course | Planned |
-| <picture><img align="absmiddle" src="./assets/icon-seal.svg" width="24" alt="Locked" /></picture> | [Learning Ink + Unity](https://videlais.github.io/learning-ink-unity/) | Free online book on interactive stories | Planned |
-| <picture><img align="absmiddle" src="./assets/icon-seal.svg" width="24" alt="Locked" /></picture> | [Unity Essentials](https://learn.unity.com/pathway/unity-essentials) | Unity Learn pathway | Up next |
-| <picture><img align="absmiddle" src="./assets/icon-seal.svg" width="24" alt="Locked" /></picture> | [Foundational C# with Microsoft](https://www.freecodecamp.org/learn/foundational-c-sharp-with-microsoft/) | freeCodeCamp certification | Up next |
-| <picture><img align="absmiddle" src="./assets/icon-seal.svg" width="24" alt="Locked" /></picture> | [VR Development](https://learn.unity.com/pathway/vr-development) | Unity Learn pathway | Planned |
-| <picture><img align="absmiddle" src="./assets/icon-seal.svg" width="24" alt="Locked" /></picture> | [Junior Programmer](https://learn.unity.com/pathway/junior-programmer) | Unity Learn pathway | Planned |
 
 ## <img src="./assets/site-h-contact.svg" width="100%" alt="Contact" />
 
