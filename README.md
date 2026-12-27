@@ -166,8 +166,8 @@ A dark-fantasy souls-like. Put the cartridge in the old TV, cross the moor, get
 through a trapped castle, and face the king who lost his voice. It has dual-katana
 combat, 6 enemy types, and a final boss with a second phase. In-game text is in Thai.
 
-**My role:** Direction and feedback, working with AI coding agents. Claude Code
-wrote the code and content, and OpenAI Codex reviewed it.
+**My role:** Direction, scene design, playtesting, bug hunting, and feedback.
+Claude Code wrote the code, and OpenAI Codex reviewed the code.
 
 **Built with:** Unity 6 · C# · HLSL · Universal Render Pipeline
 
