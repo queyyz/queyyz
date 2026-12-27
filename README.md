@@ -70,8 +70,8 @@ so I can understand both how a system works and why people need it.
 
 <p align="center">
 <a href="https://github.com/queyyz/VirtualRealityFireSafetyTrainingSystem"><img align="top" src="./assets/site-quest-vr-fire-safety-2.svg" width="50%" alt="VR Fire Safety: open the project" /></a><a href="https://github.com/queyyz/FlameMatch"><img align="top" src="./assets/site-quest-flamematch-2.svg" width="50%" alt="FlameMatch: open the project" /></a><br />
-<a href="https://github.com/queyyz/FireSOSS"><img align="top" src="./assets/site-quest-firesoss-2.svg" width="18%" alt="FireSOSS: open the project" /></a><a href="https://queyyz.github.io/resume/"><img align="top" src="./assets/site-quest-fox-2.svg" width="64%" alt="A white nine-tailed fox with gold markings under a blood moon" /></a><a href="https://github.com/queyyz/AI_YOLO"><img align="top" src="./assets/site-quest-ai-yolo-2.svg" width="18%" alt="AI_YOLO: open the project" /></a><br />
-<a href="https://github.com/queyyz/vesperfall"><img align="top" src="./assets/site-quest-vesperfall.svg" width="100%" alt="VESPERFALL: open the project" /></a>
+<a href="https://github.com/queyyz/vesperfall"><img align="top" src="./assets/site-quest-vesperfall-2.svg" width="18%" alt="VESPERFALL: open the project" /></a><a href="https://queyyz.github.io/resume/"><img align="top" src="./assets/site-quest-fox-2.svg" width="64%" alt="A white nine-tailed fox with gold markings under a blood moon" /></a><a href="https://github.com/queyyz/AI_YOLO"><img align="top" src="./assets/site-quest-ai-yolo-2.svg" width="18%" alt="AI_YOLO: open the project" /></a><br />
+<a href="https://github.com/queyyz/FireSOSS"><img align="top" src="./assets/site-quest-firesoss-3.svg" width="100%" alt="FireSOSS: open the project" /></a>
 </p>
 
 <sub>Click a blue flame to open that project, or read the details below.</sub>
@@ -121,19 +121,25 @@ types, and explains what would have worked after each round.
 </details>
 
 <details>
-<summary><picture><img align="absmiddle" src="./assets/icon-lantern.svg" width="24" alt="" /></picture>&nbsp;<b>Side Quest: FireSOSS</b> · Android prototype</summary>
+<summary><picture><img align="absmiddle" src="./assets/icon-tomoe.svg" width="24" alt="" /></picture>&nbsp;<b>Boss Quest: VESPERFALL</b> · Released · Windows</summary>
 <br>
 
-![Type](https://img.shields.io/badge/Type-Android_Prototype-B3121D?style=flat-square&logo=android&logoColor=white&labelColor=2A0609)
-![Flutter](https://img.shields.io/badge/Flutter-5C0A14?style=flat-square&logo=flutter&logoColor=FF6A55)
+![Status](https://img.shields.io/badge/Status-Released-B3121D?style=flat-square&labelColor=2A0609)
+![Genre](https://img.shields.io/badge/Genre-Souls--like-B3121D?style=flat-square&labelColor=2A0609)
+![Platform](https://img.shields.io/badge/Platform-Windows-B3121D?style=flat-square&labelColor=2A0609)
 
-A Thai-language app for when it's hard to explain where you are over the phone.
-It gets your location, drafts an SMS with a map link, and finds nearby fire
-stations. You send the message yourself; the app doesn't alert emergency services.
+A dark-fantasy souls-like with a Japanese setting, built around one duel. Put the
+cartridge in the old TV, walk the path of a thousand torii gates, light the shrine,
+and face Shiraha, who draws a second sword in phase 2. It has dual-katana combat,
+cutscenes, and an original soundtrack. In-game text is in Thai.
 
-**Built with:** Flutter · Dart · Kotlin · OpenStreetMap
+**My role:** Direction, scene design, playtesting, bug hunting, and feedback.
+Claude Code wrote the code, and OpenAI Codex reviewed the code.
 
-<a href="https://github.com/queyyz/FireSOSS"><img src="./assets/site-btn-repo.svg" height="46" alt="View Repository" /></a>
+**Built with:** Unity 6 · C# · HLSL · Universal Render Pipeline
+
+<a href="https://github.com/queyyz/vesperfall"><img src="./assets/site-btn-repo.svg" height="46" alt="View Repository" /></a>
+<a href="https://github.com/queyyz/vesperfall/releases/latest"><img src="./assets/site-btn-download.svg" height="46" alt="Download for Windows" /></a>
 
 </details>
 
@@ -155,24 +161,19 @@ annotations to training, then testing on images, video, and a live camera.
 </details>
 
 <details>
-<summary><picture><img align="absmiddle" src="./assets/icon-tomoe.svg" width="24" alt="" /></picture>&nbsp;<b>Boss Quest: VESPERFALL</b> · Released · Windows</summary>
+<summary><picture><img align="absmiddle" src="./assets/icon-lantern.svg" width="24" alt="" /></picture>&nbsp;<b>Side Quest: FireSOSS</b> · Android prototype</summary>
 <br>
 
-![Status](https://img.shields.io/badge/Status-Released-B3121D?style=flat-square&labelColor=2A0609)
-![Genre](https://img.shields.io/badge/Genre-Souls--like-B3121D?style=flat-square&labelColor=2A0609)
-![Platform](https://img.shields.io/badge/Platform-Windows-B3121D?style=flat-square&labelColor=2A0609)
+![Type](https://img.shields.io/badge/Type-Android_Prototype-B3121D?style=flat-square&logo=android&logoColor=white&labelColor=2A0609)
+![Flutter](https://img.shields.io/badge/Flutter-5C0A14?style=flat-square&logo=flutter&logoColor=FF6A55)
 
-A dark-fantasy souls-like. Put the cartridge in the old TV, cross the moor, get
-through a trapped castle, and face the king who lost his voice. It has dual-katana
-combat, 6 enemy types, and a final boss with a second phase. In-game text is in Thai.
+A Thai-language app for when it's hard to explain where you are over the phone.
+It gets your location, drafts an SMS with a map link, and finds nearby fire
+stations. You send the message yourself; the app doesn't alert emergency services.
 
-**My role:** Direction, scene design, playtesting, bug hunting, and feedback.
-Claude Code wrote the code, and OpenAI Codex reviewed the code.
+**Built with:** Flutter · Dart · Kotlin · OpenStreetMap
 
-**Built with:** Unity 6 · C# · HLSL · Universal Render Pipeline
-
-<a href="https://github.com/queyyz/vesperfall"><img src="./assets/site-btn-repo.svg" height="46" alt="View Repository" /></a>
-<a href="https://github.com/queyyz/vesperfall/releases/latest"><img src="./assets/site-btn-download.svg" height="46" alt="Download for Windows" /></a>
+<a href="https://github.com/queyyz/FireSOSS"><img src="./assets/site-btn-repo.svg" height="46" alt="View Repository" /></a>
 
 </details>
 
