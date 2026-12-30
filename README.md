@@ -148,10 +148,11 @@ types, and explains what would have worked after each round.
 ![Genre](https://img.shields.io/badge/Genre-Souls--like-B3121D?style=flat-square&labelColor=2A0609)
 ![Platform](https://img.shields.io/badge/Platform-Windows-B3121D?style=flat-square&labelColor=2A0609)
 
-A dark-fantasy souls-like with a Japanese setting, built around one duel. Put the
-cartridge in the old TV, walk the path of a thousand torii gates, light the shrine,
-and face Shiraha, who draws a second sword in phase 2. It has dual-katana combat,
-cutscenes, and an original soundtrack. In-game text is in Thai.
+A dark-fantasy souls-like with a Japanese setting, built around one long duel. Put
+the cartridge in the old TV and wake up as a monkey with one plain katana. Walk the
+path of a thousand torii gates, light the shrine, and face Shiraha, who keeps the
+root of the great cherry tree. There is no blocking, only a well-timed parry and the
+counter after it. Text is in Thai, English, and Japanese.
 
 **My role:** Direction, scene design, playtesting, bug hunting, and feedback.
 Claude Code wrote the code, and OpenAI Codex reviewed the code.
@@ -159,7 +160,7 @@ Claude Code wrote the code, and OpenAI Codex reviewed the code.
 **Built with:** Unity 6 · C# · HLSL · Universal Render Pipeline
 
 <a href="https://github.com/queyyz/vesperfall"><img src="./assets/site-btn-repo.svg" height="46" alt="View Repository" /></a>
-<a href="https://github.com/queyyz/vesperfall/releases/latest"><img src="./assets/site-btn-download.svg" height="46" alt="Download for Windows" /></a>
+<a href="https://queyyz.github.io/vesperfall/?lang=en"><img src="./assets/site-btn-download.svg" height="46" alt="Download for Windows" /></a>
 
 </details>
 
