@@ -154,8 +154,9 @@ path of a thousand torii gates, light the shrine, and face Shiraha, who keeps th
 root of the great cherry tree. There is no blocking, only a well-timed parry and the
 counter after it. Text is in Thai, English, and Japanese.
 
-**My role:** Direction, scene design, playtesting, bug hunting, and feedback.
-Claude Code wrote the code, and OpenAI Codex reviewed the code.
+**My Role:** Creative Direction, Scene Design, Playtesting, Bug Identification, and Gameplay Feedback.
+
+**AI-Assisted Development:** Code written by Claude Code and reviewed by OpenAI Codex.
 
 **Built with:** Unity 6 · C# · HLSL · Universal Render Pipeline
 
